@@ -1,4 +1,4 @@
--.** NodeJs**
+-.****NodeJS****
 
 Singkat cerita, NodeJS adalah sebuah framework Javascript yang dapat dijalankan di server dan dapat mengelola maupun mengolah request data dari client. Tentu saja prosedur pengolahan maupun pengembangan NodeJS tidak sama dengan server side programming pada umumnya seperti PHP atau pun ASP. Prosedur dan pengolahan antara NodeJS dan bahasa pemrograman web lain akan saya bahas pada artikel lain.
 
@@ -19,7 +19,7 @@ Berkaitan dengan Phonegap, pada artikel tutorial ini penulis akan mempraktikkan 
       Sesampai pada bagian Custom Setup, pembaca perlu berhenti sejenak dan memahami bahwa Installer NodeJS akan 
       melakukan pengesetan otomatis Path NPM / Node pada environment variable Windows.
 
--. **mengecek hasil instalasi NodeJS**
+-. ****mengecek hasil instalasi NodeJS****
 Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna di Windows, pembaca hanya cukup 
 membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
@@ -29,3 +29,5 @@ membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
 
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
+
+     ******---- selamat mencoba ----******
