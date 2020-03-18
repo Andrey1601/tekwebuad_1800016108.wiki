@@ -31,4 +31,4 @@ membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
 
-     ---- ****selamat mencoba**** ----
+     ---- selamat mencoba teman-teman ----
