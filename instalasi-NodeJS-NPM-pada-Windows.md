@@ -25,10 +25,10 @@ Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna d
 membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
 
-     ![](https://mkhuda.com/wp-content/uploads/2015/07/03-Test-NPM-Command.png)
+![](https://mkhuda.com/wp-content/uploads/2015/07/03-Test-NPM-Command.png)
 
 
 
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
 
-     ---- selamat mencoba ----
+     ---- ****selamat mencoba**** ----
