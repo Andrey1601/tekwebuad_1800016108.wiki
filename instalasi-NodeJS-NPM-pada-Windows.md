@@ -6,7 +6,7 @@ NodeJS datang bersama sebuah manajer paket (Package Manager) yang sangat sering 
 
 Berkaitan dengan Phonegap, pada artikel tutorial ini penulis akan mempraktikkan bagaimana melakukan instalasi NodeJS & NPM pada komputer berspesifikasi Windows untuk kebutuhan pengembangan (development) aplikasi berbasis Phonegap terbaru maupun pengembangan aplikasi NodeJS itu sendiri._ Selamat mencoba teman-teman_ !
 
--.** cara menginstal NodeJS*
+-.****cara menginstal NodeJS pada windows****
 
     1.Bagi pengguna Windows, NodeJS Installer tersedia pada situs resmi NodeJS, yakni dialamat 
       https://nodejs.org/download/. Pilih Windows Installer dan jangan lupa untuk menyesuaikan kondisi versi Windows 
@@ -25,5 +25,10 @@ membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
 
       ![](file:///C:/Users/muhar/OneDrive/Pictures/nodejs.PNG)
+
+
+Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
+
+
 
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
