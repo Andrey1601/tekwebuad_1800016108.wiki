@@ -27,8 +27,5 @@ membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
       ![](file:///C:/Users/muhar/OneDrive/Pictures/nodejs.PNG)
 
 
-Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
-
-
 
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
