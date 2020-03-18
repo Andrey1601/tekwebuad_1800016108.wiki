@@ -24,7 +24,7 @@ Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna d
 membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
 
-      ![](file:///C:/Users/muhar/OneDrive/Pictures/nodejs.PNG)
+      ![Uploading nodejs.PNG…]()
 
 
 
