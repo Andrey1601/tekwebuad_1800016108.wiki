@@ -20,6 +20,7 @@ Berkaitan dengan Phonegap, pada artikel tutorial ini penulis akan mempraktikkan 
       melakukan pengesetan otomatis Path NPM / Node pada environment variable Windows.
 
 -. ****mengecek hasil instalasi NodeJS****
+
 Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna di Windows, pembaca hanya cukup 
 membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
