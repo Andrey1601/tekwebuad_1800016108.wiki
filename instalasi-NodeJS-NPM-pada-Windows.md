@@ -24,6 +24,6 @@ Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna d
 membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter
 
 
-       ![](https://www.google.com/search?safe=strict&tbs=simg:CAQSpwIJ8CJ-AYXylq8amwILELCMpwgaYApeCAMSJgjLA1LUAckDjxnKA-UW0gG6DOcz1TOBJ880_1Ty_1NM402z3oM-I9GjAH7jsM8bi2rEwXNkcQOsbzc3XtE0JjmU9OARG8VFQMoewcNdHDmtT-Cb7qFNI_1ZHMgBAwLEI6u_1ggaCgoICAESBEqIv3MMCxCd7cEJGpUBCh0KCnNjcmVlbnNob3TapYj2AwsKCS9tLzAxemJudwoYCgZudW1iZXLapYj2AwoKCC9tLzA1ZndiChoKCHN5bW1ldHJ52qWI9gMKCggvbS8wZjI4bQoiCg9ibGFjay1hbmQtd2hpdGXapYj2AwsKCS9tLzAxZzZncwoaCghwcmludGluZ9qliPYDCgoIL20vMGM1bXEM&q=screenshot&tbm=isch&sa=X&ved=2ahUKEwiZ27KdnKPoAhXKYisKHRW3B04Qwg4oAHoECAsQJw)
+      ![](file:///C:/Users/muhar/OneDrive/Pictures/nodejs.PNG)
 
 Jika hasil command seperti tampilan diatas, maka instalasi NodeJS sudah berhasil.
