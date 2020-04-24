@@ -2,7 +2,7 @@
 
 2.setelah itu kita pasangkan template nya dengan perintah ng add @angular/material
 
-https://user-images.githubusercontent.com/62320463/80179334-81a45380-862a-11ea-901c-3904d037b6c7.png
+![image](https://user-images.githubusercontent.com/62320463/80181090-650a1a80-862e-11ea-9811-de5a497a1e16.png)
 
 3.pada app.module.ts masukan codingan seperti gambar
 
